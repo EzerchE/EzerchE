@@ -21,6 +21,6 @@ USS's optional provider features use your own API keys and follow provider terms
 
 Tried a project? Share what worked and what needs improvement through its community or issue tracker. If an open-source tool helps you, a GitHub star helps others find it. You can also [star USS in the Stremio addon catalog](https://stremio-addons.net/addons/ultimate-smart-subs).
 
-[Support development](https://buymeacoffee.com/ezerche) · [CouchMode community](https://www.reddit.com/r/CouchMode/)
+[Support development](https://donate.ezerche.com) · [CouchMode community](https://www.reddit.com/r/CouchMode/)
 
 Public downloads, websites, and documentation are separate from the private source code of USS and CouchMode.
